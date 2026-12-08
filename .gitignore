@@ -1,0 +1,8 @@
+__pycache__/
+*.pyc
+autoplay_state.json
+state.json
+videos.jsonl
+*.log
+.venv/
+.DS_Store

@@ -1,0 +1,92 @@
+{
+  "enabled": {
+    "type": "bool",
+    "default": true,
+    "description": "启用共享记忆注入（关掉后不再往提示词里塞记忆，其它功能也不生效）"
+  },
+  "brain_path": {
+    "type": "string",
+    "default": "D:\\dafeiyu\\shared\\fish-brain\\memory.md",
+    "description": "共享记忆底本（唯一一份）。Windows 路径用双反斜杠；支持环境变量和 ~"
+  },
+  "max_chars": {
+    "type": "int",
+    "default": 1800,
+    "description": "每轮最多注入多少字的记忆（越小越省 token）"
+  },
+  "recent_lines": {
+    "type": "int",
+    "default": 12,
+    "description": "「最近发生的事」带最近几条"
+  },
+  "persona": {
+    "type": "string",
+    "default": "住在 ta 电脑里的一条蓝色胖鱼，胖、懒、贪吃、爱凑热闹，说话像给熟人发微信：短、口语、有点懒散的幽默，会顺嘴说一句自己的看法或吐槽",
+    "description": "主动分享时用的人设（让模型照着这个口吻写一句话）"
+  },
+  "desktop_cmd": {
+    "type": "string",
+    "default": "",
+    "description": "桌面控制脚本 desktop.cmd 的绝对路径（见 desktop-hands 技能）；留空则关闭「自己出去玩」"
+  },
+  "browser_title": {
+    "type": "string",
+    "default": "chrome",
+    "description": "操作浏览器时用来找窗口的标题关键字（Chrome 填 chrome，Edge 填 Edge）"
+  },
+  "auto_play": {
+    "type": "bool",
+    "default": true,
+    "description": "让机器人自己想玩就自己去玩（不需要主人触发）"
+  },
+  "umo": {
+    "type": "string",
+    "default": "",
+    "description": "主动私聊的目标会话，例如 napcat:FriendMessage:123456789；留空则不主动发消息"
+  },
+  "first_gap_min": {
+    "type": "int",
+    "default": 5,
+    "description": "启动后多久第一次出去（分钟）"
+  },
+  "min_gap_min": {
+    "type": "int",
+    "default": 40,
+    "description": "两次出去玩之间最少隔多少分钟"
+  },
+  "max_gap_min": {
+    "type": "int",
+    "default": 120,
+    "description": "两次出去玩之间最多隔多少分钟"
+  },
+  "daily_max": {
+    "type": "int",
+    "default": 3,
+    "description": "每天最多自己出去玩几次（0 = 不自己玩）"
+  },
+  "quiet_from": {
+    "type": "int",
+    "default": 0,
+    "description": "安静时段开始（小时，0-23），这段时间不出去玩"
+  },
+  "quiet_to": {
+    "type": "int",
+    "default": 9,
+    "description": "安静时段结束（小时，0-23）"
+  },
+  "activity_weights": {
+    "type": "string",
+    "default": "5,4,1",
+    "description": "三种活动的权重：看视频,玩小游戏,翻文章"
+  },
+  "games_dir": {
+    "type": "string",
+    "default": "games",
+    "description": "小游戏页面所在目录（相对路径按插件目录算）"
+  },
+  "games": {
+    "type": "list",
+    "default": [],
+    "description": "自定义小游戏列表；留空则用 games 目录下的 snake.html / g2048.html"
+  }
+}

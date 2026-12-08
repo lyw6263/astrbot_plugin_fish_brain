@@ -1,0 +1,13 @@
+name: astrbot_plugin_fish_brain
+display_name: 同一个脑子（和电脑分身共享记忆）
+desc: QQ 机器人和电脑上的桌面分身读同一份记忆文件；还会自己想玩就去玩，玩完用人设口吻私聊汇报
+help: 自动生效，无需命令；说「自己玩会儿」会让它立刻去逛一圈
+version: v1.0.0
+author: dsh
+repo: https://github.com/lyw6263/astrbot_plugin_fish_brain
+support_platforms:
+  - aiocqhttp
+  - telegram
+  - qq_official
+  - wecom
+  - lark
